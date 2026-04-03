@@ -1,0 +1,13 @@
+order_id,customer_name,product,sale_amount,order_date,region
+1001,Alice,Laptop,1200.0,2024-01-15,North
+1002,Bob,Phone,850.5,2024-02-20,South
+1003,Carol,Tablet,780.0,2024-03-05,East
+1004,Dave,Laptop,1200.0,2024-01-15,North
+1006,Frank,Keyboard,95.0,2024-05-10,Unknown
+1008,Heidi,Mouse,780.0,2024-06-18,North
+1009,Ivan,Tablet,620.0,2024-07-22,East
+1010,Judy,Laptop,1350.0,2024-08-30,West
+1011,Karl,Monitor,780.0,2024-09-14,North
+1012,Leo,Keyboard,95.0,2024-10-01,South
+1013,Mia,Phone,780.0,2024-11-11,East
+1014,Nina,Tablet,620.0,2024-12-05,West

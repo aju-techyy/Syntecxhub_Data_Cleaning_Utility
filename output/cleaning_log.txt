@@ -1,0 +1,15 @@
+DATA CLEANING LOG
+=================
+Original shape : 16 rows x 6 columns
+Final shape    : 12 rows x 6 columns
+Rows removed   : 4
+
+Steps performed:
+  1. Renamed columns: {'Order ID': 'order_id', 'customer name': 'customer_name', '  Product  ': 'product', 'sale_Amount': 'sale_amount', 'order date': 'order_date', '  Region': 'region'}
+  2. Duplicate rows removed: 2
+  3. sale_amount: non-numeric values coerced to NaN using pd.to_numeric
+  4. order_date: parsed to datetime, unparseable values coerced to NaT
+  5. customer_name: 1 missing value(s) filled with 'Unknown'
+  6. region: 1 missing value(s) filled with 'Unknown'
+  7. sale_amount: 3 missing value(s) imputed with median (780.00)
+  8. order_date: 2 row(s) with unparseable dates dropped
